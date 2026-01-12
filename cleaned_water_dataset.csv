@@ -1,0 +1,1036 @@
+State,Strata,Year,WaterAccessPercent,WaterConsumptionMLD
+Johor,overall,2000,99,560
+Johor,rural,2000,98,560
+Johor,urban,2000,100,560
+Johor,overall,2001,99.7,560
+Johor,rural,2001,99,560
+Johor,urban,2001,100,560
+Johor,overall,2002,99.6,560
+Johor,rural,2002,99,560
+Johor,urban,2002,100,560
+Johor,overall,2003,99.7,560
+Johor,rural,2003,99,560
+Johor,urban,2003,100,560
+Johor,overall,2004,99.4,610
+Johor,rural,2004,98,610
+Johor,urban,2004,100,610
+Johor,overall,2005,99.5,621
+Johor,rural,2005,99,621
+Johor,urban,2005,100,621
+Johor,overall,2006,99.5,644
+Johor,rural,2006,99,644
+Johor,urban,2006,100,644
+Johor,overall,2007,99.8,664
+Johor,rural,2007,99.5,664
+Johor,urban,2007,100,664
+Johor,overall,2008,99.8,682
+Johor,rural,2008,99.5,682
+Johor,urban,2008,100,682
+Johor,overall,2009,99.8,713
+Johor,rural,2009,99.5,713
+Johor,urban,2009,100,713
+Johor,overall,2010,99.8,730
+Johor,rural,2010,99.5,730
+Johor,urban,2010,100,730
+Johor,overall,2011,99.8,738
+Johor,rural,2011,99.5,738
+Johor,urban,2011,100,738
+Johor,overall,2012,99.8,769
+Johor,rural,2012,99.5,769
+Johor,urban,2012,100,769
+Johor,overall,2013,99.8,797
+Johor,rural,2013,99.5,797
+Johor,urban,2013,100,797
+Johor,overall,2014,99.8,823
+Johor,rural,2014,99.5,823
+Johor,urban,2014,100,823
+Johor,overall,2015,99.8,811
+Johor,rural,2015,99.5,811
+Johor,urban,2015,100,811
+Johor,overall,2016,99.8,773
+Johor,rural,2016,99.5,773
+Johor,urban,2016,100,773
+Johor,overall,2017,99.8,785
+Johor,rural,2017,99.5,785
+Johor,urban,2017,100,785
+Johor,overall,2018,99.8,809
+Johor,rural,2018,99.5,809
+Johor,urban,2018,100,809
+Johor,overall,2019,99.8,835
+Johor,rural,2019,99.5,835
+Johor,urban,2019,100,835
+Johor,overall,2020,99.9,867
+Johor,rural,2020,99.8,867
+Johor,urban,2020,100,867
+Johor,overall,2021,99.9,879
+Johor,rural,2021,99.8,879
+Johor,urban,2021,100,879
+Johor,overall,2022,99.9,867
+Johor,rural,2022,99.8,867
+Johor,urban,2022,100,867
+Kedah,overall,2000,96,388
+Kedah,rural,2000,97,388
+Kedah,urban,2000,100,388
+Kedah,overall,2001,98.2,388
+Kedah,rural,2001,97,388
+Kedah,urban,2001,100,388
+Kedah,overall,2002,98.7,388
+Kedah,rural,2002,98,388
+Kedah,urban,2002,100,388
+Kedah,overall,2003,99.4,388
+Kedah,rural,2003,99,388
+Kedah,urban,2003,100,388
+Kedah,overall,2004,99.3,412
+Kedah,rural,2004,98,412
+Kedah,urban,2004,100,412
+Kedah,overall,2005,99.5,420
+Kedah,rural,2005,99,420
+Kedah,urban,2005,100,420
+Kedah,overall,2006,99,434
+Kedah,rural,2006,99,434
+Kedah,urban,2006,100,434
+Kedah,overall,2007,96,471
+Kedah,rural,2007,92.5,471
+Kedah,urban,2007,100,471
+Kedah,overall,2008,97,470
+Kedah,rural,2008,95,470
+Kedah,urban,2008,100,470
+Kedah,overall,2009,98,474
+Kedah,rural,2009,96.3,474
+Kedah,urban,2009,100,474
+Kedah,overall,2010,98.2,444
+Kedah,rural,2010,96.3,444
+Kedah,urban,2010,100,444
+Kedah,overall,2011,98.2,459
+Kedah,rural,2011,96.3,459
+Kedah,urban,2011,100,459
+Kedah,overall,2012,98.2,474
+Kedah,rural,2012,96.3,474
+Kedah,urban,2012,100,474
+Kedah,overall,2013,98.3,487
+Kedah,rural,2013,96.5,487
+Kedah,urban,2013,100,487
+Kedah,overall,2014,98.3,510
+Kedah,rural,2014,96.5,510
+Kedah,urban,2014,100,510
+Kedah,overall,2015,98.3,511
+Kedah,rural,2015,96.5,511
+Kedah,urban,2015,100,511
+Kedah,overall,2016,98.3,525
+Kedah,rural,2016,96.5,525
+Kedah,urban,2016,100,525
+Kedah,overall,2017,98.3,523
+Kedah,rural,2017,96.5,523
+Kedah,urban,2017,100,523
+Kedah,overall,2018,98.3,544
+Kedah,rural,2018,96.5,544
+Kedah,urban,2018,100,544
+Kedah,overall,2019,98.3,551
+Kedah,rural,2019,96.5,551
+Kedah,urban,2019,100,551
+Kedah,overall,2020,98.3,574
+Kedah,rural,2020,96.5,574
+Kedah,urban,2020,100,574
+Kedah,overall,2021,98.3,590
+Kedah,rural,2021,96.5,590
+Kedah,urban,2021,100,590
+Kedah,overall,2022,98.3,560
+Kedah,rural,2022,96.5,560
+Kedah,urban,2022,100,560
+Kelantan,overall,2000,53,94
+Kelantan,rural,2000,48,94
+Kelantan,urban,2000,63,94
+Kelantan,overall,2001,57.5,94
+Kelantan,rural,2001,52,94
+Kelantan,urban,2001,68,94
+Kelantan,overall,2002,61.7,94
+Kelantan,rural,2002,57,94
+Kelantan,urban,2002,71,94
+Kelantan,overall,2003,62.1,94
+Kelantan,rural,2003,57,94
+Kelantan,urban,2003,72,94
+Kelantan,overall,2004,63.8,102
+Kelantan,rural,2004,56,102
+Kelantan,urban,2004,71,102
+Kelantan,overall,2005,70,111
+Kelantan,rural,2005,60,111
+Kelantan,urban,2005,80,111
+Kelantan,overall,2006,72,116
+Kelantan,rural,2006,65,116
+Kelantan,urban,2006,79,116
+Kelantan,overall,2007,53,120
+Kelantan,rural,2007,52.1,120
+Kelantan,urban,2007,55.5,120
+Kelantan,overall,2008,54.2,122
+Kelantan,rural,2008,53.2,122
+Kelantan,urban,2008,56.3,122
+Kelantan,overall,2009,55.7,124
+Kelantan,rural,2009,54.7,124
+Kelantan,urban,2009,57.7,124
+Kelantan,overall,2010,55.5,124
+Kelantan,rural,2010,55.2,124
+Kelantan,urban,2010,56.2,124
+Kelantan,overall,2011,57.3,123
+Kelantan,rural,2011,57.4,123
+Kelantan,urban,2011,56.9,123
+Kelantan,overall,2012,59.9,130
+Kelantan,rural,2012,60.8,130
+Kelantan,urban,2012,57.9,130
+Kelantan,overall,2013,61.5,140
+Kelantan,rural,2013,63.4,140
+Kelantan,urban,2013,59.5,140
+Kelantan,overall,2014,63.2,154
+Kelantan,rural,2014,65.1,154
+Kelantan,urban,2014,61.3,154
+Kelantan,overall,2015,64,159
+Kelantan,rural,2015,66.4,159
+Kelantan,urban,2015,61.5,159
+Kelantan,overall,2016,64.7,163
+Kelantan,rural,2016,67.7,163
+Kelantan,urban,2016,61.7,163
+Kelantan,overall,2017,68,162
+Kelantan,rural,2017,74.4,162
+Kelantan,urban,2017,61.5,162
+Kelantan,overall,2018,69.3,164
+Kelantan,rural,2018,76.2,164
+Kelantan,urban,2018,62.4,164
+Kelantan,overall,2019,70.7,163
+Kelantan,rural,2019,77.8,163
+Kelantan,urban,2019,63.5,163
+Kelantan,overall,2020,70.7,170
+Kelantan,rural,2020,78.9,170
+Kelantan,urban,2020,64.5,170
+Kelantan,overall,2021,73.1,171
+Kelantan,rural,2021,80.8,171
+Kelantan,urban,2021,65.4,171
+Kelantan,overall,2022,73.9,162
+Kelantan,rural,2022,82,162
+Kelantan,urban,2022,65.8,162
+Malaysia,overall,2000,92,4394
+Malaysia,rural,2000,85,4394
+Malaysia,urban,2000,97,4394
+Malaysia,overall,2001,92.7,4394
+Malaysia,rural,2001,86,4394
+Malaysia,urban,2001,97,4394
+Malaysia,overall,2002,93.2,4394
+Malaysia,rural,2002,86,4394
+Malaysia,urban,2002,97,4394
+Malaysia,overall,2003,93.7,4394
+Malaysia,rural,2003,86.2,4394
+Malaysia,urban,2003,98.2,4394
+Malaysia,overall,2004,94,4770
+Malaysia,rural,2004,87,4770
+Malaysia,urban,2004,97,4770
+Malaysia,overall,2005,95,4992
+Malaysia,rural,2005,92,4992
+Malaysia,urban,2005,98,4992
+Malaysia,overall,2006,94.8,5025
+Malaysia,rural,2006,91,5025
+Malaysia,urban,2006,97.8,5025
+Malaysia,overall,2007,90.5,5381
+Malaysia,rural,2007,84.6,5381
+Malaysia,urban,2007,96.5,5381
+Malaysia,overall,2008,90.9,5466
+Malaysia,rural,2008,85.3,5466
+Malaysia,urban,2008,96.5,5466
+Malaysia,overall,2009,93,5531
+Malaysia,rural,2009,88.4,5531
+Malaysia,urban,2009,96.8,5531
+Malaysia,overall,2010,94.2,5602
+Malaysia,rural,2010,89.7,5602
+Malaysia,urban,2010,96.7,5602
+Malaysia,overall,2011,94.4,5695
+Malaysia,rural,2011,90.1,5695
+Malaysia,urban,2011,96.8,5695
+Malaysia,overall,2012,94.7,5873
+Malaysia,rural,2012,90.7,5873
+Malaysia,urban,2012,96.9,5873
+Malaysia,overall,2013,95.1,6064
+Malaysia,rural,2013,92.5,6064
+Malaysia,urban,2013,97,6064
+Malaysia,overall,2014,95.3,6267
+Malaysia,rural,2014,92.6,6267
+Malaysia,urban,2014,97.1,6267
+Malaysia,overall,2015,95.5,6378
+Malaysia,rural,2015,93,6378
+Malaysia,urban,2015,97.2,6378
+Malaysia,overall,2016,95.3,6490
+Malaysia,rural,2016,93.4,6490
+Malaysia,urban,2016,97.2,6490
+Malaysia,overall,2017,95.5,6447
+Malaysia,rural,2017,93.9,6447
+Malaysia,urban,2017,97.2,6447
+Malaysia,overall,2018,95.6,6605
+Malaysia,rural,2018,94,6605
+Malaysia,urban,2018,97.2,6605
+Malaysia,overall,2019,95.2,6811
+Malaysia,rural,2019,93.1,6811
+Malaysia,urban,2019,97.3,6811
+Malaysia,overall,2020,94.5,7179
+Malaysia,rural,2020,91.6,7179
+Malaysia,urban,2020,97.3,7179
+Malaysia,overall,2021,94.7,7540
+Malaysia,rural,2021,91.9,7540
+Malaysia,urban,2021,97.5,7540
+Malaysia,overall,2022,94.9,7353
+Malaysia,rural,2022,92.3,7353
+Malaysia,urban,2022,97.4,7353
+Melaka,overall,2000,99,153
+Melaka,rural,2000,99,153
+Melaka,urban,2000,100,153
+Melaka,overall,2001,99.7,153
+Melaka,rural,2001,99,153
+Melaka,urban,2001,100,153
+Melaka,overall,2002,99.6,153
+Melaka,rural,2002,99,153
+Melaka,urban,2002,100,153
+Melaka,overall,2003,99.7,153
+Melaka,rural,2003,99,153
+Melaka,urban,2003,100,153
+Melaka,overall,2004,99.6,144
+Melaka,rural,2004,99,144
+Melaka,urban,2004,100,144
+Melaka,overall,2005,99.8,150
+Melaka,rural,2005,99,150
+Melaka,urban,2005,100,150
+Melaka,overall,2006,100,155
+Melaka,rural,2006,100,155
+Melaka,urban,2006,100,155
+Melaka,overall,2007,100,196
+Melaka,rural,2007,100,196
+Melaka,urban,2007,100,196
+Melaka,overall,2008,100,202
+Melaka,rural,2008,100,202
+Melaka,urban,2008,100,202
+Melaka,overall,2009,100,173
+Melaka,rural,2009,100,173
+Melaka,urban,2009,100,173
+Melaka,overall,2010,100,177
+Melaka,rural,2010,100,177
+Melaka,urban,2010,100,177
+Melaka,overall,2011,100,180
+Melaka,rural,2011,100,180
+Melaka,urban,2011,100,180
+Melaka,overall,2012,100,187
+Melaka,rural,2012,100,187
+Melaka,urban,2012,100,187
+Melaka,overall,2013,100,193
+Melaka,rural,2013,100,193
+Melaka,urban,2013,100,193
+Melaka,overall,2014,100,196
+Melaka,rural,2014,100,196
+Melaka,urban,2014,100,196
+Melaka,overall,2015,100,202
+Melaka,rural,2015,100,202
+Melaka,urban,2015,100,202
+Melaka,overall,2016,100,206
+Melaka,rural,2016,100,206
+Melaka,urban,2016,100,206
+Melaka,overall,2017,100,206
+Melaka,rural,2017,100,206
+Melaka,urban,2017,100,206
+Melaka,overall,2018,100,209
+Melaka,rural,2018,100,209
+Melaka,urban,2018,100,209
+Melaka,overall,2019,100,210
+Melaka,rural,2019,100,210
+Melaka,urban,2019,100,210
+Melaka,overall,2020,100,215
+Melaka,rural,2020,100,215
+Melaka,urban,2020,100,215
+Melaka,overall,2021,100,230
+Melaka,rural,2021,100,230
+Melaka,urban,2021,100,230
+Melaka,overall,2022,100,228
+Melaka,rural,2022,100,228
+Melaka,urban,2022,100,228
+Negeri Sembilan,overall,2000,99,184
+Negeri Sembilan,rural,2000,99,184
+Negeri Sembilan,urban,2000,100,184
+Negeri Sembilan,overall,2001,99.5,184
+Negeri Sembilan,rural,2001,99,184
+Negeri Sembilan,urban,2001,100,184
+Negeri Sembilan,overall,2002,99.5,184
+Negeri Sembilan,rural,2002,99,184
+Negeri Sembilan,urban,2002,100,184
+Negeri Sembilan,overall,2003,99.5,184
+Negeri Sembilan,rural,2003,99,184
+Negeri Sembilan,urban,2003,100,184
+Negeri Sembilan,overall,2004,99.6,183
+Negeri Sembilan,rural,2004,99,183
+Negeri Sembilan,urban,2004,100,183
+Negeri Sembilan,overall,2005,99.8,181
+Negeri Sembilan,rural,2005,99,181
+Negeri Sembilan,urban,2005,100,181
+Negeri Sembilan,overall,2006,100,190
+Negeri Sembilan,rural,2006,100,190
+Negeri Sembilan,urban,2006,100,190
+Negeri Sembilan,overall,2007,99.8,231
+Negeri Sembilan,rural,2007,99.5,231
+Negeri Sembilan,urban,2007,100,231
+Negeri Sembilan,overall,2008,99.8,237
+Negeri Sembilan,rural,2008,99.5,237
+Negeri Sembilan,urban,2008,100,237
+Negeri Sembilan,overall,2009,99.8,213
+Negeri Sembilan,rural,2009,99.5,213
+Negeri Sembilan,urban,2009,100,213
+Negeri Sembilan,overall,2010,99.8,229
+Negeri Sembilan,rural,2010,99.5,229
+Negeri Sembilan,urban,2010,100,229
+Negeri Sembilan,overall,2011,99.9,239
+Negeri Sembilan,rural,2011,99.8,239
+Negeri Sembilan,urban,2011,100,239
+Negeri Sembilan,overall,2012,99.9,247
+Negeri Sembilan,rural,2012,99.8,247
+Negeri Sembilan,urban,2012,100,247
+Negeri Sembilan,overall,2013,99.9,255
+Negeri Sembilan,rural,2013,99.8,255
+Negeri Sembilan,urban,2013,100,255
+Negeri Sembilan,overall,2014,99.9,259
+Negeri Sembilan,rural,2014,99.8,259
+Negeri Sembilan,urban,2014,100,259
+Negeri Sembilan,overall,2015,99.9,276
+Negeri Sembilan,rural,2015,99.8,276
+Negeri Sembilan,urban,2015,100,276
+Negeri Sembilan,overall,2016,99.9,287
+Negeri Sembilan,rural,2016,99.8,287
+Negeri Sembilan,urban,2016,100,287
+Negeri Sembilan,overall,2017,99.9,288
+Negeri Sembilan,rural,2017,99.8,288
+Negeri Sembilan,urban,2017,100,288
+Negeri Sembilan,overall,2018,99.9,293
+Negeri Sembilan,rural,2018,99.8,293
+Negeri Sembilan,urban,2018,100,293
+Negeri Sembilan,overall,2019,99.9,294
+Negeri Sembilan,rural,2019,99.8,294
+Negeri Sembilan,urban,2019,100,294
+Negeri Sembilan,overall,2020,99.9,318
+Negeri Sembilan,rural,2020,99.8,318
+Negeri Sembilan,urban,2020,100,318
+Negeri Sembilan,overall,2021,99.9,327
+Negeri Sembilan,rural,2021,99.8,327
+Negeri Sembilan,urban,2021,100,327
+Negeri Sembilan,overall,2022,99.9,307
+Negeri Sembilan,rural,2022,99.8,307
+Negeri Sembilan,urban,2022,100,307
+Pahang,overall,2000,93,211
+Pahang,rural,2000,93,211
+Pahang,urban,2000,98,211
+Pahang,overall,2001,92.8,211
+Pahang,rural,2001,89,211
+Pahang,urban,2001,98,211
+Pahang,overall,2002,92.7,211
+Pahang,rural,2002,89,211
+Pahang,urban,2002,98,211
+Pahang,overall,2003,92.8,211
+Pahang,rural,2003,89,211
+Pahang,urban,2003,98,211
+Pahang,overall,2004,94.5,214
+Pahang,rural,2004,90,214
+Pahang,urban,2004,99,214
+Pahang,overall,2005,95.5,223
+Pahang,rural,2005,92,223
+Pahang,urban,2005,99,223
+Pahang,overall,2006,93.5,233
+Pahang,rural,2006,89,233
+Pahang,urban,2006,98,233
+Pahang,overall,2007,93,308
+Pahang,rural,2007,89,308
+Pahang,urban,2007,98,308
+Pahang,overall,2008,93,320
+Pahang,rural,2008,89,320
+Pahang,urban,2008,98,320
+Pahang,overall,2009,97.8,271
+Pahang,rural,2009,96,271
+Pahang,urban,2009,100,271
+Pahang,overall,2010,98,264
+Pahang,rural,2010,96,264
+Pahang,urban,2010,100,264
+Pahang,overall,2011,98,286
+Pahang,rural,2011,96,286
+Pahang,urban,2011,100,286
+Pahang,overall,2012,98,287
+Pahang,rural,2012,96,287
+Pahang,urban,2012,100,287
+Pahang,overall,2013,98,299
+Pahang,rural,2013,96,299
+Pahang,urban,2013,100,299
+Pahang,overall,2014,98,303
+Pahang,rural,2014,96,303
+Pahang,urban,2014,100,303
+Pahang,overall,2015,98,309
+Pahang,rural,2015,96,309
+Pahang,urban,2015,100,309
+Pahang,overall,2016,98,342
+Pahang,rural,2016,96,342
+Pahang,urban,2016,100,342
+Pahang,overall,2017,98,333
+Pahang,rural,2017,96,333
+Pahang,urban,2017,100,333
+Pahang,overall,2018,98,333
+Pahang,rural,2018,96,333
+Pahang,urban,2018,100,333
+Pahang,overall,2019,98,339
+Pahang,rural,2019,96,339
+Pahang,urban,2019,100,339
+Pahang,overall,2020,98,367
+Pahang,rural,2020,96,367
+Pahang,urban,2020,100,367
+Pahang,overall,2021,98,391
+Pahang,rural,2021,96,391
+Pahang,urban,2021,100,391
+Pahang,overall,2022,98,385
+Pahang,rural,2022,96,385
+Pahang,urban,2022,100,385
+Perak,overall,2000,99,450
+Perak,rural,2000,99,450
+Perak,urban,2000,100,450
+Perak,overall,2001,99.6,450
+Perak,rural,2001,99,450
+Perak,urban,2001,100,450
+Perak,overall,2002,99.5,450
+Perak,rural,2002,99,450
+Perak,urban,2002,100,450
+Perak,overall,2003,99.6,450
+Perak,rural,2003,99,450
+Perak,urban,2003,100,450
+Perak,overall,2004,99.6,474
+Perak,rural,2004,99,474
+Perak,urban,2004,100,474
+Perak,overall,2005,99.8,487
+Perak,rural,2005,99,487
+Perak,urban,2005,100,487
+Perak,overall,2006,99.8,486
+Perak,rural,2006,99.5,486
+Perak,urban,2006,100,486
+Perak,overall,2007,99,496
+Perak,rural,2007,97.2,496
+Perak,urban,2007,100,496
+Perak,overall,2008,99.5,508
+Perak,rural,2008,98.9,508
+Perak,urban,2008,100,508
+Perak,overall,2009,99.2,526
+Perak,rural,2009,98,526
+Perak,urban,2009,100,526
+Perak,overall,2010,99.2,552
+Perak,rural,2010,98,552
+Perak,urban,2010,100,552
+Perak,overall,2011,99.6,556
+Perak,rural,2011,99.2,556
+Perak,urban,2011,100,556
+Perak,overall,2012,99.6,592
+Perak,rural,2012,99.2,592
+Perak,urban,2012,100,592
+Perak,overall,2013,99.6,607
+Perak,rural,2013,99.2,607
+Perak,urban,2013,100,607
+Perak,overall,2014,99.6,623
+Perak,rural,2014,99.2,623
+Perak,urban,2014,100,623
+Perak,overall,2015,99.6,628
+Perak,rural,2015,99.2,628
+Perak,urban,2015,100,628
+Perak,overall,2016,99.6,655
+Perak,rural,2016,99.2,655
+Perak,urban,2016,100,655
+Perak,overall,2017,99.6,648
+Perak,rural,2017,99.2,648
+Perak,urban,2017,100,648
+Perak,overall,2018,99.6,665
+Perak,rural,2018,99.2,665
+Perak,urban,2018,100,665
+Perak,overall,2019,99.6,679
+Perak,rural,2019,99.2,679
+Perak,urban,2019,100,679
+Perak,overall,2020,99.6,706
+Perak,rural,2020,99.2,706
+Perak,urban,2020,100,706
+Perak,overall,2021,99.6,703
+Perak,rural,2021,99.2,703
+Perak,urban,2021,100,703
+Perak,overall,2022,99.6,699
+Perak,rural,2022,99.2,699
+Perak,urban,2022,100,699
+Perlis,overall,2000,98,47
+Perlis,rural,2000,98,47
+Perlis,urban,2000,100,47
+Perlis,overall,2001,98,47
+Perlis,rural,2001,97,47
+Perlis,urban,2001,100,47
+Perlis,overall,2002,99.2,47
+Perlis,rural,2002,98,47
+Perlis,urban,2002,100,47
+Perlis,overall,2003,99.3,47
+Perlis,rural,2003,99,47
+Perlis,urban,2003,100,47
+Perlis,overall,2004,99.3,50
+Perlis,rural,2004,98,50
+Perlis,urban,2004,100,50
+Perlis,overall,2005,99.5,50
+Perlis,rural,2005,99,50
+Perlis,urban,2005,100,50
+Perlis,overall,2006,99.5,51
+Perlis,rural,2006,99,51
+Perlis,urban,2006,100,51
+Perlis,overall,2007,99,50
+Perlis,rural,2007,99,50
+Perlis,urban,2007,100,50
+Perlis,overall,2008,99.4,54
+Perlis,rural,2008,99,54
+Perlis,urban,2008,100,54
+Perlis,overall,2009,99.4,49
+Perlis,rural,2009,99,49
+Perlis,urban,2009,100,49
+Perlis,overall,2010,99.4,63
+Perlis,rural,2010,99,63
+Perlis,urban,2010,100,63
+Perlis,overall,2011,99.5,62
+Perlis,rural,2011,99,62
+Perlis,urban,2011,100,62
+Perlis,overall,2012,99.5,57
+Perlis,rural,2012,99,57
+Perlis,urban,2012,100,57
+Perlis,overall,2013,99.5,65
+Perlis,rural,2013,99,65
+Perlis,urban,2013,100,65
+Perlis,overall,2014,99.5,81
+Perlis,rural,2014,99,81
+Perlis,urban,2014,100,81
+Perlis,overall,2015,99.5,81
+Perlis,rural,2015,99,81
+Perlis,urban,2015,100,81
+Perlis,overall,2016,99.5,82
+Perlis,rural,2016,99,82
+Perlis,urban,2016,100,82
+Perlis,overall,2017,99.5,78
+Perlis,rural,2017,99,78
+Perlis,urban,2017,100,78
+Perlis,overall,2018,99.5,80
+Perlis,rural,2018,99,80
+Perlis,urban,2018,100,80
+Perlis,overall,2019,99.5,80
+Perlis,rural,2019,99,80
+Perlis,urban,2019,100,80
+Perlis,overall,2020,99.5,78
+Perlis,rural,2020,99,78
+Perlis,urban,2020,100,78
+Perlis,overall,2021,99.5,80
+Perlis,rural,2021,99,80
+Perlis,urban,2021,100,80
+Perlis,overall,2022,99.5,80
+Perlis,rural,2022,99,80
+Perlis,urban,2022,100,80
+Pulau Pinang,overall,2000,99,377
+Pulau Pinang,rural,2000,99,377
+Pulau Pinang,urban,2000,100,377
+Pulau Pinang,overall,2001,99.8,377
+Pulau Pinang,rural,2001,99,377
+Pulau Pinang,urban,2001,100,377
+Pulau Pinang,overall,2002,99.8,377
+Pulau Pinang,rural,2002,99,377
+Pulau Pinang,urban,2002,100,377
+Pulau Pinang,overall,2003,99.8,377
+Pulau Pinang,rural,2003,99,377
+Pulau Pinang,urban,2003,100,377
+Pulau Pinang,overall,2004,99.6,388
+Pulau Pinang,rural,2004,99,388
+Pulau Pinang,urban,2004,100,388
+Pulau Pinang,overall,2005,99.8,400
+Pulau Pinang,rural,2005,99,400
+Pulau Pinang,urban,2005,100,400
+Pulau Pinang,overall,2006,99.5,408
+Pulau Pinang,rural,2006,99,408
+Pulau Pinang,urban,2006,100,408
+Pulau Pinang,overall,2007,99.9,427
+Pulau Pinang,rural,2007,99.5,427
+Pulau Pinang,urban,2007,100,427
+Pulau Pinang,overall,2008,99.9,439
+Pulau Pinang,rural,2008,99.6,439
+Pulau Pinang,urban,2008,100,439
+Pulau Pinang,overall,2009,99.9,451
+Pulau Pinang,rural,2009,99.6,451
+Pulau Pinang,urban,2009,100,451
+Pulau Pinang,overall,2010,99.9,468
+Pulau Pinang,rural,2010,99.7,468
+Pulau Pinang,urban,2010,100,468
+Pulau Pinang,overall,2011,99.8,459
+Pulau Pinang,rural,2011,99.7,459
+Pulau Pinang,urban,2011,100,459
+Pulau Pinang,overall,2012,99.9,475
+Pulau Pinang,rural,2012,99.7,475
+Pulau Pinang,urban,2012,100,475
+Pulau Pinang,overall,2013,99.9,481
+Pulau Pinang,rural,2013,99.7,481
+Pulau Pinang,urban,2013,100,481
+Pulau Pinang,overall,2014,99.9,483
+Pulau Pinang,rural,2014,99.7,483
+Pulau Pinang,urban,2014,100,483
+Pulau Pinang,overall,2015,99.9,483
+Pulau Pinang,rural,2015,99.7,483
+Pulau Pinang,urban,2015,100,483
+Pulau Pinang,overall,2016,99.9,492
+Pulau Pinang,rural,2016,99.7,492
+Pulau Pinang,urban,2016,100,492
+Pulau Pinang,overall,2017,99.9,482
+Pulau Pinang,rural,2017,99.8,482
+Pulau Pinang,urban,2017,100,482
+Pulau Pinang,overall,2018,99.9,491
+Pulau Pinang,rural,2018,99.8,491
+Pulau Pinang,urban,2018,100,491
+Pulau Pinang,overall,2019,99.9,499
+Pulau Pinang,rural,2019,99.8,499
+Pulau Pinang,urban,2019,100,499
+Pulau Pinang,overall,2020,99.9,533
+Pulau Pinang,rural,2020,99.8,533
+Pulau Pinang,urban,2020,100,533
+Pulau Pinang,overall,2021,99.9,547
+Pulau Pinang,rural,2021,99.8,547
+Pulau Pinang,urban,2021,100,547
+Pulau Pinang,overall,2022,99.9,534
+Pulau Pinang,rural,2022,99.8,534
+Pulau Pinang,urban,2022,100,534
+Sabah,overall,2000,73,156
+Sabah,rural,2000,73,156
+Sabah,urban,2000,88,156
+Sabah,overall,2001,72.9,156
+Sabah,rural,2001,59,156
+Sabah,urban,2001,88,156
+Sabah,overall,2002,72.9,156
+Sabah,rural,2002,59,156
+Sabah,urban,2002,88,156
+Sabah,overall,2003,73.9,156
+Sabah,rural,2003,59,156
+Sabah,urban,2003,90,156
+Sabah,overall,2004,75.8,207
+Sabah,rural,2004,62,207
+Sabah,urban,2004,89,207
+Sabah,overall,2005,75.5,254
+Sabah,rural,2005,61,254
+Sabah,urban,2005,90,254
+Sabah,overall,2006,77,294
+Sabah,rural,2006,64,294
+Sabah,urban,2006,94,294
+Sabah,overall,2007,76,294
+Sabah,rural,2007,52,294
+Sabah,urban,2007,99,294
+Sabah,overall,2008,76,252
+Sabah,rural,2008,52,252
+Sabah,urban,2008,99,252
+Sabah,overall,2009,76.3,259
+Sabah,rural,2009,52.3,259
+Sabah,urban,2009,99.2,259
+Sabah,overall,2010,79.7,222
+Sabah,rural,2010,58.6,222
+Sabah,urban,2010,99.5,222
+Sabah,overall,2011,80,279
+Sabah,rural,2011,59,279
+Sabah,urban,2011,99.5,279
+Sabah,overall,2012,82,305
+Sabah,rural,2012,64.2,305
+Sabah,urban,2012,99.8,305
+Sabah,overall,2013,86,314
+Sabah,rural,2013,73.1,314
+Sabah,urban,2013,99.8,314
+Sabah,overall,2014,86.5,330
+Sabah,rural,2014,73.1,330
+Sabah,urban,2014,99.8,330
+Sabah,overall,2015,87.9,315
+Sabah,rural,2015,76,315
+Sabah,urban,2015,99.8,315
+Sabah,overall,2016,89.4,338
+Sabah,rural,2016,79,338
+Sabah,urban,2016,99.8,338
+Sabah,overall,2017,89,323
+Sabah,rural,2017,78,323
+Sabah,urban,2017,100,323
+Sabah,overall,2018,89,341
+Sabah,rural,2018,78,341
+Sabah,urban,2018,100,341
+Sabah,overall,2019,89,366
+Sabah,rural,2019,78,366
+Sabah,urban,2019,100,366
+Sabah,overall,2020,77,313
+Sabah,rural,2020,54,313
+Sabah,urban,2020,100,313
+Sabah,overall,2021,78,425
+Sabah,rural,2021,56,425
+Sabah,urban,2021,100,425
+Sabah,overall,2022,80.5,394
+Sabah,rural,2022,61,394
+Sabah,urban,2022,100,394
+Sarawak,overall,2000,96,289
+Sarawak,rural,2000,92,289
+Sarawak,urban,2000,100,289
+Sarawak,overall,2001,95.8,289
+Sarawak,rural,2001,92,289
+Sarawak,urban,2001,100,289
+Sarawak,overall,2002,95.8,289
+Sarawak,rural,2002,92,289
+Sarawak,urban,2002,100,289
+Sarawak,overall,2003,95.8,289
+Sarawak,rural,2003,92,289
+Sarawak,urban,2003,100,289
+Sarawak,overall,2004,96,336
+Sarawak,rural,2004,92,336
+Sarawak,urban,2004,100,336
+Sarawak,overall,2005,96,327
+Sarawak,rural,2005,92,327
+Sarawak,urban,2005,100,327
+Sarawak,overall,2006,96,352
+Sarawak,rural,2006,92,352
+Sarawak,urban,2006,100,352
+Sarawak,overall,2007,77,400
+Sarawak,rural,2007,54.1,400
+Sarawak,urban,2007,100,400
+Sarawak,overall,2008,78,409
+Sarawak,rural,2008,56.5,409
+Sarawak,urban,2008,99,409
+Sarawak,overall,2009,86.2,441
+Sarawak,rural,2009,61.5,441
+Sarawak,urban,2009,99.5,441
+Sarawak,overall,2010,93.7,449
+Sarawak,rural,2010,61.7,449
+Sarawak,urban,2010,99.5,449
+Sarawak,overall,2011,93.7,431
+Sarawak,rural,2011,63,431
+Sarawak,urban,2011,99.5,431
+Sarawak,overall,2012,93.8,432
+Sarawak,rural,2012,63.5,432
+Sarawak,urban,2012,99.6,432
+Sarawak,overall,2013,93.8,446
+Sarawak,rural,2013,76,446
+Sarawak,urban,2013,99.7,446
+Sarawak,overall,2014,94,469
+Sarawak,rural,2014,76.6,469
+Sarawak,urban,2014,99.8,469
+Sarawak,overall,2015,87.9,478
+Sarawak,rural,2015,78,478
+Sarawak,urban,2015,99.8,478
+Sarawak,overall,2016,89.2,463
+Sarawak,rural,2016,78.7,463
+Sarawak,urban,2016,99.8,463
+Sarawak,overall,2017,89.6,476
+Sarawak,rural,2017,79.5,476
+Sarawak,urban,2017,99.8,476
+Sarawak,overall,2018,89.8,487
+Sarawak,rural,2018,79.7,487
+Sarawak,urban,2018,99.9,487
+Sarawak,overall,2019,81.9,499
+Sarawak,rural,2019,64.8,499
+Sarawak,urban,2019,99.9,499
+Sarawak,overall,2020,83.4,548
+Sarawak,rural,2020,66.5,548
+Sarawak,urban,2020,99,548
+Sarawak,overall,2021,83.6,579
+Sarawak,rural,2021,66.9,579
+Sarawak,urban,2021,99,579
+Sarawak,overall,2022,83.7,602
+Sarawak,rural,2022,67.2,602
+Sarawak,urban,2022,99,602
+Selangor,overall,2000,99,1312
+Selangor,rural,2000,98,1312
+Selangor,urban,2000,100,1312
+Selangor,overall,2001,99.8,1312
+Selangor,rural,2001,98,1312
+Selangor,urban,2001,100,1312
+Selangor,overall,2002,99.7,1312
+Selangor,rural,2002,98,1312
+Selangor,urban,2002,100,1312
+Selangor,overall,2003,99.9,1312
+Selangor,rural,2003,99,1312
+Selangor,urban,2003,100,1312
+Selangor,overall,2004,99.6,1474
+Selangor,rural,2004,99,1474
+Selangor,urban,2004,100,1474
+Selangor,overall,2005,99.5,1579
+Selangor,rural,2005,99,1579
+Selangor,urban,2005,100,1579
+Selangor,overall,2006,99.9,1460
+Selangor,rural,2006,99,1460
+Selangor,urban,2006,100,1460
+Selangor,overall,2007,99.9,1520
+Selangor,rural,2007,99,1520
+Selangor,urban,2007,100,1520
+Selangor,overall,2008,99.9,1562
+Selangor,rural,2008,99,1562
+Selangor,urban,2008,100,1562
+Selangor,overall,2009,99.9,1621
+Selangor,rural,2009,99,1621
+Selangor,urban,2009,100,1621
+Selangor,overall,2010,99.5,1655
+Selangor,rural,2010,99,1655
+Selangor,urban,2010,100,1655
+Selangor,overall,2011,99.8,1653
+Selangor,rural,2011,99.5,1653
+Selangor,urban,2011,100,1653
+Selangor,overall,2012,99.8,1686
+Selangor,rural,2012,99.5,1686
+Selangor,urban,2012,100,1686
+Selangor,overall,2013,99.8,1735
+Selangor,rural,2013,99.5,1735
+Selangor,urban,2013,100,1735
+Selangor,overall,2014,99.8,1779
+Selangor,rural,2014,99.5,1779
+Selangor,urban,2014,100,1779
+Selangor,overall,2015,99.8,1862
+Selangor,rural,2015,99.5,1862
+Selangor,urban,2015,100,1862
+Selangor,overall,2016,99.8,1883
+Selangor,rural,2016,99.5,1883
+Selangor,urban,2016,100,1883
+Selangor,overall,2017,99.8,1870
+Selangor,rural,2017,99.5,1870
+Selangor,urban,2017,100,1870
+Selangor,overall,2018,99.8,1916
+Selangor,rural,2018,99.5,1916
+Selangor,urban,2018,100,1916
+Selangor,overall,2019,99.8,2012
+Selangor,rural,2019,99.5,2012
+Selangor,urban,2019,100,2012
+Selangor,overall,2020,99.8,2186
+Selangor,rural,2020,99.5,2186
+Selangor,urban,2020,100,2186
+Selangor,overall,2021,99.8,2294
+Selangor,rural,2021,99.5,2294
+Selangor,urban,2021,100,2294
+Selangor,overall,2022,99.8,2230
+Selangor,rural,2022,99.5,2230
+Selangor,urban,2022,100,2230
+Terengganu,overall,2000,81,156
+Terengganu,rural,2000,78,156
+Terengganu,urban,2000,84,156
+Terengganu,overall,2001,82.4,156
+Terengganu,rural,2001,79,156
+Terengganu,urban,2001,86,156
+Terengganu,overall,2002,87.7,156
+Terengganu,rural,2002,79,156
+Terengganu,urban,2002,97,156
+Terengganu,overall,2003,87.8,156
+Terengganu,rural,2003,79,156
+Terengganu,urban,2003,97,156
+Terengganu,overall,2004,84.8,162
+Terengganu,rural,2004,81,162
+Terengganu,urban,2004,88,162
+Terengganu,overall,2005,96,172
+Terengganu,rural,2005,83,172
+Terengganu,urban,2005,100,172
+Terengganu,overall,2006,91,185
+Terengganu,rural,2006,83,185
+Terengganu,urban,2006,98,185
+Terengganu,overall,2007,90,187
+Terengganu,rural,2007,81.5,187
+Terengganu,urban,2007,98,187
+Terengganu,overall,2008,90.4,190
+Terengganu,rural,2008,82,190
+Terengganu,urban,2008,98.5,190
+Terengganu,overall,2009,90.7,198
+Terengganu,rural,2009,82.5,198
+Terengganu,urban,2009,98.6,198
+Terengganu,overall,2010,95.7,206
+Terengganu,rural,2010,92.7,206
+Terengganu,urban,2010,98.6,206
+Terengganu,overall,2011,95.8,208
+Terengganu,rural,2011,92.8,208
+Terengganu,urban,2011,98.8,208
+Terengganu,overall,2012,96,216
+Terengganu,rural,2012,92.9,216
+Terengganu,urban,2012,99.1,216
+Terengganu,overall,2013,96,230
+Terengganu,rural,2013,92.9,230
+Terengganu,urban,2013,99.1,230
+Terengganu,overall,2014,96,241
+Terengganu,rural,2014,92.9,241
+Terengganu,urban,2014,99.1,241
+Terengganu,overall,2015,96,246
+Terengganu,rural,2015,92.9,246
+Terengganu,urban,2015,99.1,246
+Terengganu,overall,2016,96,264
+Terengganu,rural,2016,92.9,264
+Terengganu,urban,2016,99.1,264
+Terengganu,overall,2017,96,256
+Terengganu,rural,2017,92.9,256
+Terengganu,urban,2017,99.1,256
+Terengganu,overall,2018,96,255
+Terengganu,rural,2018,92.9,255
+Terengganu,urban,2018,99.1,255
+Terengganu,overall,2019,96,266
+Terengganu,rural,2019,92.9,266
+Terengganu,urban,2019,99.1,266
+Terengganu,overall,2020,96,286
+Terengganu,rural,2020,92.9,286
+Terengganu,urban,2020,99.1,286
+Terengganu,overall,2021,96,302
+Terengganu,rural,2021,92.9,302
+Terengganu,urban,2021,99.1,302
+Terengganu,overall,2022,96,286
+Terengganu,rural,2022,92.9,286
+Terengganu,urban,2022,99.1,286
+W.P. Labuan,overall,2000,100,16
+W.P. Labuan,rural,2000,100,16
+W.P. Labuan,urban,2000,100,16
+W.P. Labuan,overall,2001,100,16
+W.P. Labuan,rural,2001,100,16
+W.P. Labuan,urban,2001,100,16
+W.P. Labuan,overall,2002,100,16
+W.P. Labuan,rural,2002,100,16
+W.P. Labuan,urban,2002,100,16
+W.P. Labuan,overall,2003,100,16
+W.P. Labuan,rural,2003,100,16
+W.P. Labuan,urban,2003,100,16
+W.P. Labuan,overall,2004,100,16
+W.P. Labuan,rural,2004,100,16
+W.P. Labuan,urban,2004,100,16
+W.P. Labuan,overall,2005,100,18
+W.P. Labuan,rural,2005,100,18
+W.P. Labuan,urban,2005,100,18
+W.P. Labuan,overall,2006,100,17
+W.P. Labuan,rural,2006,100,17
+W.P. Labuan,urban,2006,100,17
+W.P. Labuan,overall,2007,100,18
+W.P. Labuan,rural,2007,100,18
+W.P. Labuan,urban,2007,100,18
+W.P. Labuan,overall,2008,100,19
+W.P. Labuan,rural,2008,100,19
+W.P. Labuan,urban,2008,100,19
+W.P. Labuan,overall,2009,100,18
+W.P. Labuan,rural,2009,100,18
+W.P. Labuan,urban,2009,100,18
+W.P. Labuan,overall,2010,100,19
+W.P. Labuan,rural,2010,100,19
+W.P. Labuan,urban,2010,100,19
+W.P. Labuan,overall,2011,100,21
+W.P. Labuan,rural,2011,100,21
+W.P. Labuan,urban,2011,100,21
+W.P. Labuan,overall,2012,100,16
+W.P. Labuan,rural,2012,100,16
+W.P. Labuan,urban,2012,100,16
+W.P. Labuan,overall,2013,100,16
+W.P. Labuan,rural,2013,100,16
+W.P. Labuan,urban,2013,100,16
+W.P. Labuan,overall,2014,100,17
+W.P. Labuan,rural,2014,100,17
+W.P. Labuan,urban,2014,100,17
+W.P. Labuan,overall,2015,100,17
+W.P. Labuan,rural,2015,100,17
+W.P. Labuan,urban,2015,100,17
+W.P. Labuan,overall,2016,100,17
+W.P. Labuan,rural,2016,100,17
+W.P. Labuan,urban,2016,100,17
+W.P. Labuan,overall,2017,100,17
+W.P. Labuan,rural,2017,100,17
+W.P. Labuan,urban,2017,100,17
+W.P. Labuan,overall,2018,100,18
+W.P. Labuan,rural,2018,100,18
+W.P. Labuan,urban,2018,100,18
+W.P. Labuan,overall,2019,100,18
+W.P. Labuan,rural,2019,100,18
+W.P. Labuan,urban,2019,100,18
+W.P. Labuan,overall,2020,100,17
+W.P. Labuan,rural,2020,100,17
+W.P. Labuan,urban,2020,100,17
+W.P. Labuan,overall,2021,100,20
+W.P. Labuan,rural,2021,100,20
+W.P. Labuan,urban,2021,100,20
+W.P. Labuan,overall,2022,100,19
+W.P. Labuan,rural,2022,100,19
+W.P. Labuan,urban,2022,100,19
